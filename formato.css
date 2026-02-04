@@ -1,0 +1,11 @@
+td{color:rgb(48, 18, 102); font-family:Times New Roman;  font-size: 20px;}
+h1{color:rgb(125, 20, 80  ); font-family:Elephant;} 
+h2{color:rgb(62, 7, 107  ); font-family:Elephant; font-size: 30px;}
+p{color:rgb(125, 20, 80  ); font-family:Elephant; font-size: 25px;}
+body{ background-color:rgb(203, 168, 168);}
+table {border: 10px solid pink;}
+th{border: 7px solid pink;}
+td {border: 7px solid pink;}
+h1 {text-align: center;}
+h2{text-align: center;}
+p{text-align: center;}
